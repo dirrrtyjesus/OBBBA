@@ -1,0 +1,7 @@
+[dependencies]
+solana-program = "2.2.20"
+borsh = "0.10.3"
+thiserror = "1.0.58"
+
+[lib]
+crate-type = ["cdylib", "lib"]
